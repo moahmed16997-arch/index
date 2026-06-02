@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>NEW PROJECT</title>
+    <link rel="stylesheet" href="STYLE.css"/>
+
+    <style>
+        /* التأثيرات الحركية العالمية (Transitions & Effects) للكروت */
+        .ee {
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease, background-color 0.3s ease;
+            cursor: pointer;
+            background-color: rgba(255, 255, 255, 0.9);
+            animation: fadeIn 0.5s ease forwards; /* أنيميشن دخول خرافي */
+        }
+        
+        /* تأثير التحويم الفخم */
+        .ee:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 22px 40px rgba(0,0,0,0.18);
+            background-color: #ffffff;
+        }
+
+        /* حركة زووم سلسة للصور جوة الكارت */
+        .ee img {
+            transition: transform 0.4s ease;
+        }
+        .ee:hover img {
+            transform: scale(1.07);
+        }
+
+        /* تصميم أزرار التصنيفات بشكل متناسق واحترافي */
+        .categories-nav {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+            width: 100%;
+        }
+        .category-btn {
+            background-color: #ffffff;
+            color: #333;
+            border: 2px solid #b89e6f;
+            padding: 8px 22px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .category-btn.active, .category-btn:hover {
+            background-color: #b89e6f;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        /* أنيميشن الظهور السلس */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* رسالة مخصصة عند عدم وجود نتائج للبحث */
+        .no-results {
+            color: #ff4d4d;
+            font-size: 22px;
+            font-weight: bold;
+            margin: 40px auto;
+            text-align: center;
+            display: none;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="a">
+    <div class="b">
+        <a href="file:///E:/Koshary%20Game/HTML/support.html"target="_blank">Support</a>
+        <a href="file:///E:/Koshary%20Game/HTML/location.html#"target="_blank">About</a>
+        <button class="button" onclick="window.location.href='login metwally.html';">Sign In</button>
+    </div>
+    <img class="logo" src="images/download.png" width="300"/>
+</div>
+
+<div class="d">
+    <div>
+        <span>أهلاً بك في مجمدات الحاج متولي</span>
+    </div>
+    <div class="dd">
+        <button class="button" onclick="filterProducts()">Search</button>
+        <input id="searchInput" placeholder="ابحث هنا (تونة، فراخ، جبنة...)" oninput="filterProducts()"/>
+    </div>
+</div>
+
+<div class="e">
+    <span>المنتجات</span>
+
+    <div class="categories-nav">
+        <button class="category-btn active" onclick="filterCategory('all', this)">كل المنتجات</button>
+        <button class="category-btn" onclick="filterCategory('لحوم', this)">اللحوم</button>
+        <button class="category-btn" onclick="filterCategory('فراخ', this)">الفراخ</button>
+        <button class="category-btn" onclick="filterCategory('جبنة', this)">الجبنة</button>
+        <button class="category-btn" onclick="filterCategory('بطاطس', this)">بطاطس</button>
+        <button class="category-btn" onclick="filterCategory('تونة', this)">التونة</button>
+        <button class="category-btn" onclick="filterCategory('مربى', this)">المربى</button>
+        <button class="category-btn" onclick="filterCategory('كبد وقوانص', this)">كبد وقوانص</button>
+        <button class="category-btn" onclick="filterCategory('اخرى', this)">اخرى</button>
+    </div>
+
+    <h3 class="hh">عروض لفترة مؤقتة🔥</h3>
+   
+    <div class="products-container" id="productsContainer">
+        <div class="no-results" id="noResultsMessage">عذراً، لم نجد منتجات تطابق بحثك! 🔍</div>
+       
+
+
+        <div class="ee" data-name="رنجة" data-category="لحوم">
+            <img src="images/qwer.png"/>
+            <h2>كيلو رنجة فالت</h2>
+            <button class="btn">اطلب الان</button>
+            
+
+        </div>
+
+        <div class="ee" data-name="لحمة قطع برازيلي" data-category="لحوم">
+            <img src="images/meat.png"/>
+            <h2>كيلو لحمة قطع برازيلي</h2>
+            <button class="btn">اطلب الان</button>
+        </div>
+                                <div class="ee" data-name="لحمة مفرومة برازيلي" data-category="لحوم">
+            <img src="images/ah/bra.jpg"/>
+            <h2>كيلو مفروم برازيلي</h2>
+            <button class="btn">اطلب الان</button>
+
+    </div> 
+
+        <div class="ee" data-name="جبنة عبور لاند" data-category="جبنة">
+            <img src="images/land.png"/>
+            <h2>كيلو جبنة عبور لاند</h2>
+            <button class="btn">اطلب الان</button>
+        </div>
+       
+        <div class="ee" data-name="جبنة دومتي بيضاء فيتا" data-category="جبنة">
+            <img src="images/domty.png"/>
+            <h2>كيلو جبنة دومتي</h2>
+            <button class="btn">اطلب الان</button>
+        </div>
+                                <div class="ee" data-name="جبنة موتذاريلا الفتح" data-category="جبنة">
+            <img src="images/ah/qq.jpg"/>
+            <h2>كيلو جبنة موتذاريلا الفتح</h2>
+            <button class="btn">اطلب الان</button>
+
+    </div> 
+                    <div class="ee" data-name="جبنة موتذاريلا الحمد" data-category="جبنة">
+            <img src="images/ah/qw.jpg"/>
+            <h2>كيلو جبنة موتذاريلا الحمد</h2>
+            <button class="btn">اطلب الان</button>
+
+    </div> 
+
+        <div class="ee" data-name="تونة قطع" data-category="تونة">
+            <img src="images/ttoo.png"/>
+            <h2>3 علب تونة Vip قطع</h2>
+            <button class="btn">اطلب الان</button>
+        </div>
+
+        <div class="ee" data-name="تونة مفتتة حار وبارد" data-category="تونة">
+            <img src="images/toona.png"/>
+            <h2>3 علب تونة Vip مفتتة حار وبارد</h2>
+            <button class="btn">اطلب الان</button>
+        </div>
+
+        <div class="ee" data-name="بطاطس فارم فريتس" data-category="بطاطس">
+            <img src="images/pot.png"/>
+            <h2>كيس بطاطس فارم فريتس درجة اولى</h2>
+            <button class="btn">اطلب الان</button>
+        </div>
+
+        <div class="ee" data-name="بطاطس فرصة صوابع مقرمشة" data-category="بطاطس">
+            <img src="images/pott.png"/>
+            <h2>كيس بطاطس فرصة</h2>
+            <button class="btn">اطلب الان</button>
+        </div>
+                <div class="ee" data-name="فرخة فريش" data-category="فراخ">
+            <img src="images/download1.png"/>
+            <h2>كيلو و200 جرام فرخة فريش</h2>
+            <button class="btn">اطلب الان</button>
+        </div>
+       
+        <div class="ee" data-name="فرخة بانيه طازة" data-category="فراخ">
+            <img src="images/download3.png"/>
+            <h2>2كيلو بانيه طازة</h2>
+            <button class="btn">اطلب الان</button>
+        </div>
+
+
+        <div class="ee" data-name="وجبة شيكيتيا" data-category="فراخ">
+            <img src="images/chicken/chi1.jpg"/>
+            <h2>12 قطعة وجبة شيكيتيا</h2>
+            <button class="btn">اطلب الان</button>
+
+    </div> 
+
+            <div class="ee" data-name="فرخة دبوس مجمد" data-category="فراخ">
+            <img src="images/chicken/chi2.jpg"/>
+            <h2>2طبق دبوس مجمد صول</h2>
+            <button class="btn">اطلب الان</button>
+
+    </div> 
+            <div class="ee" data-name="طبق صدور فراخ" data-category="فراخ">
+            <img src="images/chicken/chi3.jpg"/>
+            <h2>طبق صدور فراخ 800جرام</h2>
+            <button class="btn">اطلب الان</button>
+
+    </div> 
+            <div class="ee" data-name="فرخة حشو طازة كيلو ونصف" data-category="فراخ">
+            <img src="images/chicken/chi4.jpg"/>
+            <h2>طبق 2فرخة حشو طازة كيلو ونصف</h2>
+            <button class="btn">اطلب الان</button>
+
+    </div> 
+
+            <div class="ee" data-name="كيلو فرخة وراك فريش" data-category="فراخ">
+            <img src="images/chicken/chi6.jpg"/>
+            <h2>كيلو وراك فريش</h2>
+            <button class="btn">اطلب الان</button>
+
+    </div> 
+            <div class="ee" data-name="طبف وراك فريش" data-category="فراخ">
+            <img src="images/chicken/chi7.jpg"/>
+            <h2>2طبق وراك فريش وزن الطبق 800جرام</h2>
+            <button class="btn">اطلب الان</button>
+
+    </div> 
+                            <div class="ee" data-name="فرخة شاورما صدور صافي" data-category="فراخ">
+            <img src="images/ah/sha.jpg"/>
+            <h2>850 كيلو شاورما فراخ صدور صافي</h2>
+            <button class="btn">اطلب الان</button>
+
+    </div> 
+            <div class="ee" data-name="مربى كريمي مشمش" data-category="مربى">
+            <img src="images/mrb/m1.jpg"/>
+            <h2>430جرام مربى فيتراك كريمي مشمش</h2>
+            <button class="btn">اطلب الان</button>
+
+    </div> 
+                <div class="ee" data-name="مربى كريمي فراولة" data-category="مربى">
+            <img src="images/mrb/m2.jpg"/>
+            <h2>430جرام مربى فيتراك كريمي فراولة</h2>
+            <button class="btn">اطلب الان</button>
+
+    </div> 
+                <div class="ee" data-name="مربى كريمي تين" data-category="مربى">
+            <img src="images/mrb/m3.jpg"/>
+            <h2>850جرام مربى فيتراك كريمي تين</h2>
+            <button class="btn">اطلب الان</button>
+
+    </div> 
+                <div class="ee" data-name="مربى مشمش كبير" data-category="مربى">
+            <img src="images/mrb/m4.jpg"/>
+            <h2>850 جرام مربى فيتراك مشمش كبير</h2>
+            <button class="btn">اطلب الان</button>
+
+    </div>
+                        <div class="ee" data-name="ممبار جاهز للحشو" data-category="اخرى">
+            <img src="images/ah/mmm.jpg"/>
+            <h2>طبق ممبار جاهز للحشو</h2>
+            <button class="btn">اطلب الان</button>
+
+    </div>  
+
+                        <div class="ee" data-name="لحمة برجر ميتلاند" data-category="لحوم">
+            <img src="images/ah/brm.jpg"/>
+            <h2>25 قطعة برجر ميتلاند</h2>
+            <button class="btn">اطلب الان</button>
+
+    </div> 
+                            <div class="ee" data-name="لحمة برجر فرحة" data-category="لحوم">
+            <img src="images/ah/brm1.jpg"/>
+            <h2>25 قطعة برجر فرحة</h2>
+            <button class="btn">اطلب الان</button>
+
+    </div> 
+                                <div class="ee" data-name="كبدة وقوانص طبق" data-category="كبد وقوانص">
+            <img src="images/ah/kbd.jpg"/>
+            <h2>2 طبق كبد صافي ملوكي وزن الطبق 450 جرام</h2>
+            <button class="btn">اطلب الان</button>
+
+    </div> 
+                                <div class="ee" data-name="كبد وقوانص 3 اطباق" data-category="كبد وقوانص">
+            <img src="images/ah/kbd1.jpg"/>
+            <h2>3طبق كبد وقوانص ملوكي وزن الطبق 450 جرام</h2>
+            <button class="btn">اطلب الان</button>
+
+    </div> 
+    
+    
+    
+</div>
+
+<script>
+    let currentCategory = 'all';
+
+    function filterProducts() {
+        // التقاط كلمة البحث وتحويلها لحروف صغيرة لضمان الدقة
+        const searchInput = document.getElementById('searchInput').value.trim().toLowerCase();
+        const products = document.querySelectorAll('.products-container .ee');
+        let visibleCount = 0;
+
+        products.forEach(product => {
+            const productName = product.getAttribute('data-name').toLowerCase();
+            const productCategory = product.getAttribute('data-category');
+
+            // ذكاء البحث: التحقق من وجود الكلمة (من أول حرف) + مطابقة القسم المختار
+            const matchesSearch = productName.includes(searchInput);
+            const matchesCategory = (currentCategory === 'all' || productCategory === currentCategory);
+
+            if (matchesSearch && matchesCategory) {
+                product.style.display = 'flex';
+                // إعادة تفعيل أنيميشن الـ fadeIn مع كل حرف لإعطاء مظهر تفاعلي رائع
+                product.style.animation = 'none';
+                product.offsetHeight; 
+                product.style.animation = 'fadeIn 0.4s ease forwards';
+                visibleCount++;
+            } else {
+                product.style.display = 'none';
+            }
+        });
+
+        // إظهار أو إخفاء رسالة "عذراً لم نجد منتجات"
+        const noResults = document.getElementById('noResultsMessage');
+        if (visibleCount === 0) {
+            noResults.style.display = 'block';
+        } else {
+            noResults.style.display = 'none';
+        }
+    }
+
+    // دالة التحكم في قائمة التصنيفات
+    function filterCategory(category, buttonElement) {
+        currentCategory = category;
+        
+        // تبديل الكلاس النشط (active) للإضاءة حول الزر المختار
+        const buttons = document.querySelectorAll('.category-btn');
+        buttons.forEach(btn => btn.classList.remove('active'));
+        buttonElement.classList.add('active');
+        
+        // تحديث البحث تلقائياً لدمج الفلترة مع الكلمة المكتوبة
+        filterProducts();
+    }
+</script>
+<script>
+const phoneNumber = "201033406544"; // حط رقم الواتساب بتاعك
+
+document.querySelectorAll('.ee .btn').forEach(button => {
+    button.addEventListener('click', function () {
+        const productName = this.parentElement.getAttribute('data-name');
+        const message = `السلام عليكم، أريد طلب ${productName}`;
+        const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+        window.open(whatsappUrl, '_blank');
+    });
+});
+</script>
+
+</body>
+</html>

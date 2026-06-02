@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام الدعم الفني</title>
+    <style>
+        /* تصميم زر الدعم */
+        .support-widget {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .support-button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            font-size: 24px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .support-button:hover { transform: scale(1.1); }
+
+        /* صندوق الشات */
+        .support-card {
+            display: none;
+            position: fixed;
+            bottom: 90px;
+            right: 20px;
+            width: 300px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+            overflow: hidden;
+            animation: slideUp 0.3s ease-out;
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .card-header {
+            background: #007bff;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .card-body {
+            padding: 15px;
+        }
+
+        .support-option {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            text-decoration: none;
+            color: #333;
+            transition: background 0.2s;
+        }
+
+        .support-option:hover { background: #f8f9fa; }
+
+        .support-option i { margin-left: 10px; }
+    </style>
+</head>
+<body>
+
+    <!-- الواجهة -->
+    <div class="support-widget">
+        <div class="support-card" id="supportCard">
+            <div class="card-header">كيف يمكننا مساعدتك؟</div>
+            <div class="card-body">
+                <a href="https://api.whatsapp.com/send?phone=%2B201033406544&token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IjEyNSJ9.eyJleHAiOjE3ODA0MjYxMDEsInBob25lIjoiKzIwMTAzMzQwNjU0NCIsImNvbnRleHQiOiJBZmkyS2Ztd0dtaXRDYlVqQlhCeXRBZmZXU0JyREFBQThqWWxHRGZYMUZ3dFJHVmQ0NHBWWlF1azNMcHdLQmc0WEc0Nkprblg5RlE3WlVPMHE5VDcxSVpIV2cyQ3lRdXNuVHRIRDI2VmlNakhCVThESjZWZ0M2ME5faFF3bWdCdmZLa2VqLXN2eXRzcGdQaGxqeHNobzhra2xRIiwic291cmNlIjoiRkJfUGFnZSIsImFwcCI6ImZhY2Vib29rIiwiZW50cnlfcG9pbnQiOiJwYWdlX2N0YSJ9.vjeOex2piobCAwXGUoQYHoSWFLWuK5pH-JbH4rGL1ZITua2vllwi8WvHzfR7S7QwbEp9SYV9aurhKVI3wvU5Cg&fbclid=IwY2xjawSKvhRleHRuA2FlbQIxMABicmlkETJrM0hjZTZyN1MwY1Znc0gyc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHrUsqdTzdCa9UgFoQcWyzgOzHZmVbqhEvA7bA2A-TmC5EkWJ0tjiyAjxxIRU_aem_bQd9f1lRnfFcYDWd9_tSCQ" target="_blank" class="support-option">
+                    💬 تواصل عبر واتساب
+                </a>
+                <a href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox?compose=CllgCJlGTtvVJxVdjpfTfcNdZXnstMVwXMBvmHlxZDgRXWxMkXxKzPQnFFfmHsZSqxsgmcPcbmL" class="support-option">
+    📧 راسلنا عبر الإيميل
+</a>
+
+                <a href="tel:+201033406544" class="support-option">
+                    📞 اتصل بنا مباشرة
+                </a>
+            </div>
+        </div>
+        
+        <button class="support-button" onclick="toggleSupport()">❓</button>
+    </div>
+
+    <script>
+        function toggleSupport() {
+            const card = document.getElementById('supportCard');
+            if (card.style.display === 'block') {
+                card.style.display = 'none';
+            } else {
+                card.style.display = 'block';
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"> <head>
+    <meta charset="UTF-8">
+    <title>موقع مجمدات الحاج متولي</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Roboto", sans-serif;
+            font-weight: bold;
+            background-color: rgb(250, 237, 237);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        p {
+            margin: 20px auto;
+            text-align: center;
+            padding: 25px;
+            border-radius: 20px;
+            width: 600px;
+            background-color: rgb(255, 255, 255);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* ضل خفيف احترافي */
+            color: rgb(0, 0, 0);
+            font-size: 24px; /* قللتها شوية عشان العنوان الطويل ميتزحمش */
+        }
+        
+        .v, .r {
+            background-color: rgb(250, 237, 237);
+        }
+        
+        h1 {
+            font-weight: bold;
+            font-family: Arial;
+            text-align: center;
+            margin-top: 10px;
+        }
+        
+        /* الصورة الرئيسية اللي فوق */
+        .r > img {
+            width: 150px;
+            border-radius: 30px;
+            display: block;
+            margin: 0 auto; /* عشان تيجي في النص فوق */
+        }
+
+        /* الجزء الخاص بالتواصل (الـ Container) */
+        .gh {
+            width: 600px; /* نفس عرض الكارت عشان يبقوا متناسقين */
+            margin: 20px auto; /* يجي في النص */
+            font-size: 26px;
+            
+            /* السحر كله هنا */
+            display: flex;
+            flex-direction: row-reverse; /* بيعكس العناصر عشان الصورة تروح أقصى اليمين والكلام ع الشمال */
+            align-items: flex-end; /* ينزل الصورة والكلام لـ "جنوب" أو أسفل الـ div */
+            justify-content: flex-end; /* يخليهم يبدأوا من اليمين تماماً */
+            gap: 15px; /* مسافة بين الصورة والكلام */
+        }
+
+        /* لوجو الواتساب */
+        .gh img {
+            width: 50px; /* حجم مناسب للوجو الواتساب */
+            height: auto;
+            border-radius: 0; /* لوجو الواتساب مش محتاج border-radius كبير */
+        }
+        .gh a {
+
+            padding: 5px 15px;
+            text-decoration: none;
+            border-radius: 15px;
+            color: rgb(0, 0, 0);
+        }
+    </style>
+</head>
+<body>
+    <div class="r">
+        <img src="images/download.png" alt="اللوجو"/>
+        <div class="v">
+            <h1>موقع مجمدات الحاج متولي</h1>
+            <p>
+                اسيوط شارع محمد فريد امام مسجد بدر بجوار الشركة الهندسية للمحاريث المتفرع من شارع السادات ابراج التوحيد
+            </p>
+        </div>
+        
+        <div class="gh">
+            <img src="images/WhatsApp_Logo_green.svg.webp" alt="واتساب"/>
+            <a href="https://api.whatsapp.com/send?phone=%2B201033406544&token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IjEyNSJ9.eyJleHAiOjE3ODA0MjYxMDEsInBob25lIjoiKzIwMTAzMzQwNjU0NCIsImNvbnRleHQiOiJBZmkyS2Ztd0dtaXRDYlVqQlhCeXRBZmZXU0JyREFBQThqWWxHRGZYMUZ3dFJHVmQ0NHBWWlF1azNMcHdLQmc0WEc0Nkprblg5RlE3WlVPMHE5VDcxSVpIV2cyQ3lRdXNuVHRIRDI2VmlNakhCVThESjZWZ0M2ME5faFF3bWdCdmZLa2VqLXN2eXRzcGdQaGxqeHNobzhra2xRIiwic291cmNlIjoiRkJfUGFnZSIsImFwcCI6ImZhY2Vib29rIiwiZW50cnlfcG9pbnQiOiJwYWdlX2N0YSJ9.vjeOex2piobCAwXGUoQYHoSWFLWuK5pH-JbH4rGL1ZITua2vllwi8WvHzfR7S7QwbEp9SYV9aurhKVI3wvU5Cg&fbclid=IwY2xjawSKvhRleHRuA2FlbQIxMABicmlkETJrM0hjZTZyN1MwY1Znc0gyc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHrUsqdTzdCa9UgFoQcWyzgOzHZmVbqhEvA7bA2A-TmC5EkWJ0tjiyAjxxIRU_aem_bQd9f1lRnfFcYDWd9_tSCQ" target="_blank">للتواصل 👈🏾👈🏾01033406544</a>
+        </div>
+    </div>
+</body>
+</html>
